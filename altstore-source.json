@@ -1,0 +1,34 @@
+{
+  "name": "DigiFlash Updates",
+  "identifier": "local.digiflash.source",
+  "apps": [
+    {
+      "name": "DigiFlash",
+      "bundleIdentifier": "local.digiflash.app",
+      "developerName": "hviet235",
+      "subtitle": "Digicam flash, cập nhật trực tiếp",
+      "localizedDescription": "Remake Flash Cam: chọn máy digicam, chụp ra màu CCD/flash, không paywall.",
+      "iconURL": "https://github.com/hviet235.png",
+      "tintColor": "FF9E40",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-30T19:30:00+07:00",
+          "localizedDescription": "Thêm cập nhật trực tiếp 24/7.",
+          "downloadURL": "https://github.com/hviet235/mac-remote/releases/download/v1.1/DigiFlash.ipa",
+          "size": 0,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Chụp ảnh digicam",
+          "NSPhotoLibraryAddUsageDescription": "Lưu ảnh vào Thư viện"
+        }
+      }
+    }
+  ],
+  "news": []
+}
